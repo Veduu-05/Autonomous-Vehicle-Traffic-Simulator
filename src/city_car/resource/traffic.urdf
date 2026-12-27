@@ -1,0 +1,6 @@
+<?xml version="1.0" ?>
+<robot name="traffic">
+  <webots>
+    <plugin type="city_car.traffic_plugin.TrafficPlugin" />
+  </webots>
+</robot>

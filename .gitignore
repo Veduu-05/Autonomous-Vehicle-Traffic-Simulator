@@ -1,0 +1,14 @@
+/venv/
+/build/
+/install/
+/log/
+/webots_ros2/
+/src/webots_ros2_driver/
+/src/webots_ros2_msgs/
+*.deb
+*.tar.gz
+*.pt
+*.mp4
+*.webm
+__pycache__/
+.pytest_cache/

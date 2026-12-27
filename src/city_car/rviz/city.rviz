@@ -1,0 +1,24 @@
+Visualization Manager:
+  Class: ""
+  Displays:
+    - {Class: rviz_default_plugins/Grid, Name: Grid, Enabled: true, Cell Size: 10, Plane Cell Count: 12}
+    - {Class: rviz_default_plugins/TF, Name: TF, Enabled: true}
+    - Class: rviz_default_plugins/Path
+      Name: Route
+      Enabled: true
+      Color: 25; 200; 60
+      Topic: {Value: /route, Depth: 1, Durability Policy: Transient Local, Reliability Policy: Reliable, History Policy: Keep Last}
+    - Class: rviz_default_plugins/LaserScan
+      Name: Distance sensor
+      Enabled: true
+      Size (m): 0.3
+      Topic: {Value: /scan, Depth: 1, Durability Policy: Volatile, Reliability Policy: Best Effort, History Policy: Keep Last}
+    - Class: rviz_default_plugins/Image
+      Name: Perception
+      Enabled: true
+      Topic: {Value: /perception/image, Depth: 1, Durability Policy: Volatile, Reliability Policy: Reliable, History Policy: Keep Last}
+  Global Options: {Fixed Frame: map, Background Color: 48; 48; 48, Frame Rate: 15}
+  Tools:
+    - {Class: rviz_default_plugins/MoveCamera}
+  Views:
+    Current: {Class: rviz_default_plugins/TopDownOrtho, Scale: 8, X: 0, Y: 0}

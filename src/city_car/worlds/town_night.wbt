@@ -1,0 +1,197 @@
+#VRML_SIM R2025a utf8
+EXTERNPROTO "https://raw.githubusercontent.com/cyberbotics/webots/R2025a/projects/humans/pedestrian/protos/Pedestrian.proto"
+WorldInfo { title "Virtual city" basicTimeStep 20 FPS 20 }
+Viewpoint { orientation -0.2844 0.4201 0.8618 1.3318 position -60 -50 60 follow "car" }
+Background { skyColor [ 0.02 0.02 0.06 ] luminosity 0.8 }
+DirectionalLight { direction 0.4 0.3 -1 intensity 0.25 ambientIntensity 0.0833333 castShadows FALSE }
+Solid { name "ground" children [ Pose { translation 0 0 -0.05 children [ DEF GROUND Shape { appearance PBRAppearance { baseColor 0.2 0.35 0.18 roughness 1 metalness 0 } geometry Box { size 190 140 0.1 } } ] } ] boundingObject Pose { translation 0 0 -0.05 children [ Box { size 190 140 0.1 } ] } }
+Solid { name "roads" children [
+Pose { translation -70 40 0.005 children [ Shape { appearance PBRAppearance { baseColor 0.12 0.12 0.13 roughness 1 metalness 0 } geometry Box { size 8 8 0.01 } } ] }
+Pose { translation -20 40 0.005 children [ Shape { appearance PBRAppearance { baseColor 0.12 0.12 0.13 roughness 1 metalness 0 } geometry Box { size 8 8 0.01 } } ] }
+Pose { translation 30 40 0.005 children [ Shape { appearance PBRAppearance { baseColor 0.12 0.12 0.13 roughness 1 metalness 0 } geometry Box { size 8 8 0.01 } } ] }
+Pose { translation -70 0 0.005 children [ Shape { appearance PBRAppearance { baseColor 0.12 0.12 0.13 roughness 1 metalness 0 } geometry Box { size 8 8 0.01 } } ] }
+Pose { translation -20 0 0.005 children [ Shape { appearance PBRAppearance { baseColor 0.12 0.12 0.13 roughness 1 metalness 0 } geometry Box { size 8 8 0.01 } } ] }
+Pose { translation 30 0 0.005 children [ Shape { appearance PBRAppearance { baseColor 0.12 0.12 0.13 roughness 1 metalness 0 } geometry Box { size 8 8 0.01 } } ] }
+Pose { translation 70 0 0.005 children [ Shape { appearance PBRAppearance { baseColor 0.12 0.12 0.13 roughness 1 metalness 0 } geometry Box { size 8 8 0.01 } } ] }
+Pose { translation -20 -40 0.005 children [ Shape { appearance PBRAppearance { baseColor 0.12 0.12 0.13 roughness 1 metalness 0 } geometry Box { size 8 8 0.01 } } ] }
+Pose { translation 30 -40 0.005 children [ Shape { appearance PBRAppearance { baseColor 0.12 0.12 0.13 roughness 1 metalness 0 } geometry Box { size 8 8 0.01 } } ] }
+Pose { translation 70 -40 0.005 children [ Shape { appearance PBRAppearance { baseColor 0.12 0.12 0.13 roughness 1 metalness 0 } geometry Box { size 8 8 0.01 } } ] }
+Pose { translation -45 40 0.005 children [ Shape { appearance PBRAppearance { baseColor 0.12 0.12 0.13 roughness 1 metalness 0 } geometry Box { size 42 8 0.01 } } ] }
+Pose { translation -45 40 0.012 children [ Shape { appearance PBRAppearance { baseColor 0.9 0.7 0 roughness 1 metalness 0 emissiveColor 0.6 0.45 0 } geometry Box { size 42 0.15 0.01 } } ] }
+Pose { translation -45 43.85 0.012 children [ Shape { appearance PBRAppearance { baseColor 0.9 0.9 0.9 roughness 1 metalness 0 emissiveColor 0.6 0.6 0.6 } geometry Box { size 42 0.15 0.01 } } ] }
+Pose { translation -45 36.15 0.012 children [ Shape { appearance PBRAppearance { baseColor 0.9 0.9 0.9 roughness 1 metalness 0 emissiveColor 0.6 0.6 0.6 } geometry Box { size 42 0.15 0.01 } } ] }
+Pose { translation 5 40 0.005 children [ Shape { appearance PBRAppearance { baseColor 0.12 0.12 0.13 roughness 1 metalness 0 } geometry Box { size 42 8 0.01 } } ] }
+Pose { translation 5 40 0.012 children [ Shape { appearance PBRAppearance { baseColor 0.9 0.7 0 roughness 1 metalness 0 emissiveColor 0.6 0.45 0 } geometry Box { size 42 0.15 0.01 } } ] }
+Pose { translation 5 43.85 0.012 children [ Shape { appearance PBRAppearance { baseColor 0.9 0.9 0.9 roughness 1 metalness 0 emissiveColor 0.6 0.6 0.6 } geometry Box { size 42 0.15 0.01 } } ] }
+Pose { translation 5 36.15 0.012 children [ Shape { appearance PBRAppearance { baseColor 0.9 0.9 0.9 roughness 1 metalness 0 emissiveColor 0.6 0.6 0.6 } geometry Box { size 42 0.15 0.01 } } ] }
+Pose { translation -70 20 0.005 children [ Shape { appearance PBRAppearance { baseColor 0.12 0.12 0.13 roughness 1 metalness 0 } geometry Box { size 8 32 0.01 } } ] }
+Pose { translation -70 20 0.012 children [ Shape { appearance PBRAppearance { baseColor 0.9 0.7 0 roughness 1 metalness 0 emissiveColor 0.6 0.45 0 } geometry Box { size 0.15 32 0.01 } } ] }
+Pose { translation -66.15 20 0.012 children [ Shape { appearance PBRAppearance { baseColor 0.9 0.9 0.9 roughness 1 metalness 0 emissiveColor 0.6 0.6 0.6 } geometry Box { size 0.15 32 0.01 } } ] }
+Pose { translation -73.85 20 0.012 children [ Shape { appearance PBRAppearance { baseColor 0.9 0.9 0.9 roughness 1 metalness 0 emissiveColor 0.6 0.6 0.6 } geometry Box { size 0.15 32 0.01 } } ] }
+Pose { translation -45 0 0.005 children [ Shape { appearance PBRAppearance { baseColor 0.12 0.12 0.13 roughness 1 metalness 0 } geometry Box { size 42 8 0.01 } } ] }
+Pose { translation -45 0 0.012 children [ Shape { appearance PBRAppearance { baseColor 0.9 0.7 0 roughness 1 metalness 0 emissiveColor 0.6 0.45 0 } geometry Box { size 42 0.15 0.01 } } ] }
+Pose { translation -45 3.85 0.012 children [ Shape { appearance PBRAppearance { baseColor 0.9 0.9 0.9 roughness 1 metalness 0 emissiveColor 0.6 0.6 0.6 } geometry Box { size 42 0.15 0.01 } } ] }
+Pose { translation -45 -3.85 0.012 children [ Shape { appearance PBRAppearance { baseColor 0.9 0.9 0.9 roughness 1 metalness 0 emissiveColor 0.6 0.6 0.6 } geometry Box { size 42 0.15 0.01 } } ] }
+Pose { translation 5 0 0.005 children [ Shape { appearance PBRAppearance { baseColor 0.12 0.12 0.13 roughness 1 metalness 0 } geometry Box { size 42 8 0.01 } } ] }
+Pose { translation 5 0 0.012 children [ Shape { appearance PBRAppearance { baseColor 0.9 0.7 0 roughness 1 metalness 0 emissiveColor 0.6 0.45 0 } geometry Box { size 42 0.15 0.01 } } ] }
+Pose { translation 5 3.85 0.012 children [ Shape { appearance PBRAppearance { baseColor 0.9 0.9 0.9 roughness 1 metalness 0 emissiveColor 0.6 0.6 0.6 } geometry Box { size 42 0.15 0.01 } } ] }
+Pose { translation 5 -3.85 0.012 children [ Shape { appearance PBRAppearance { baseColor 0.9 0.9 0.9 roughness 1 metalness 0 emissiveColor 0.6 0.6 0.6 } geometry Box { size 42 0.15 0.01 } } ] }
+Pose { translation 50 0 0.005 children [ Shape { appearance PBRAppearance { baseColor 0.12 0.12 0.13 roughness 1 metalness 0 } geometry Box { size 32 8 0.01 } } ] }
+Pose { translation 50 0 0.012 children [ Shape { appearance PBRAppearance { baseColor 0.9 0.7 0 roughness 1 metalness 0 emissiveColor 0.6 0.45 0 } geometry Box { size 32 0.15 0.01 } } ] }
+Pose { translation 50 3.85 0.012 children [ Shape { appearance PBRAppearance { baseColor 0.9 0.9 0.9 roughness 1 metalness 0 emissiveColor 0.6 0.6 0.6 } geometry Box { size 32 0.15 0.01 } } ] }
+Pose { translation 50 -3.85 0.012 children [ Shape { appearance PBRAppearance { baseColor 0.9 0.9 0.9 roughness 1 metalness 0 emissiveColor 0.6 0.6 0.6 } geometry Box { size 32 0.15 0.01 } } ] }
+Pose { translation -20 20 0.005 children [ Shape { appearance PBRAppearance { baseColor 0.12 0.12 0.13 roughness 1 metalness 0 } geometry Box { size 8 32 0.01 } } ] }
+Pose { translation -20 20 0.012 children [ Shape { appearance PBRAppearance { baseColor 0.9 0.7 0 roughness 1 metalness 0 emissiveColor 0.6 0.45 0 } geometry Box { size 0.15 32 0.01 } } ] }
+Pose { translation -16.15 20 0.012 children [ Shape { appearance PBRAppearance { baseColor 0.9 0.9 0.9 roughness 1 metalness 0 emissiveColor 0.6 0.6 0.6 } geometry Box { size 0.15 32 0.01 } } ] }
+Pose { translation -23.85 20 0.012 children [ Shape { appearance PBRAppearance { baseColor 0.9 0.9 0.9 roughness 1 metalness 0 emissiveColor 0.6 0.6 0.6 } geometry Box { size 0.15 32 0.01 } } ] }
+Pose { translation -20 -20 0.005 children [ Shape { appearance PBRAppearance { baseColor 0.12 0.12 0.13 roughness 1 metalness 0 } geometry Box { size 8 32 0.01 } } ] }
+Pose { translation -20 -20 0.012 children [ Shape { appearance PBRAppearance { baseColor 0.9 0.7 0 roughness 1 metalness 0 emissiveColor 0.6 0.45 0 } geometry Box { size 0.15 32 0.01 } } ] }
+Pose { translation -16.15 -20 0.012 children [ Shape { appearance PBRAppearance { baseColor 0.9 0.9 0.9 roughness 1 metalness 0 emissiveColor 0.6 0.6 0.6 } geometry Box { size 0.15 32 0.01 } } ] }
+Pose { translation -23.85 -20 0.012 children [ Shape { appearance PBRAppearance { baseColor 0.9 0.9 0.9 roughness 1 metalness 0 emissiveColor 0.6 0.6 0.6 } geometry Box { size 0.15 32 0.01 } } ] }
+Pose { translation 30 20 0.005 children [ Shape { appearance PBRAppearance { baseColor 0.12 0.12 0.13 roughness 1 metalness 0 } geometry Box { size 8 32 0.01 } } ] }
+Pose { translation 30 20 0.012 children [ Shape { appearance PBRAppearance { baseColor 0.9 0.7 0 roughness 1 metalness 0 emissiveColor 0.6 0.45 0 } geometry Box { size 0.15 32 0.01 } } ] }
+Pose { translation 33.85 20 0.012 children [ Shape { appearance PBRAppearance { baseColor 0.9 0.9 0.9 roughness 1 metalness 0 emissiveColor 0.6 0.6 0.6 } geometry Box { size 0.15 32 0.01 } } ] }
+Pose { translation 26.15 20 0.012 children [ Shape { appearance PBRAppearance { baseColor 0.9 0.9 0.9 roughness 1 metalness 0 emissiveColor 0.6 0.6 0.6 } geometry Box { size 0.15 32 0.01 } } ] }
+Pose { translation 30 -20 0.005 children [ Shape { appearance PBRAppearance { baseColor 0.12 0.12 0.13 roughness 1 metalness 0 } geometry Box { size 8 32 0.01 } } ] }
+Pose { translation 30 -20 0.012 children [ Shape { appearance PBRAppearance { baseColor 0.9 0.7 0 roughness 1 metalness 0 emissiveColor 0.6 0.45 0 } geometry Box { size 0.15 32 0.01 } } ] }
+Pose { translation 33.85 -20 0.012 children [ Shape { appearance PBRAppearance { baseColor 0.9 0.9 0.9 roughness 1 metalness 0 emissiveColor 0.6 0.6 0.6 } geometry Box { size 0.15 32 0.01 } } ] }
+Pose { translation 26.15 -20 0.012 children [ Shape { appearance PBRAppearance { baseColor 0.9 0.9 0.9 roughness 1 metalness 0 emissiveColor 0.6 0.6 0.6 } geometry Box { size 0.15 32 0.01 } } ] }
+Pose { translation 5 -40 0.005 children [ Shape { appearance PBRAppearance { baseColor 0.12 0.12 0.13 roughness 1 metalness 0 } geometry Box { size 42 8 0.01 } } ] }
+Pose { translation 5 -40 0.012 children [ Shape { appearance PBRAppearance { baseColor 0.9 0.7 0 roughness 1 metalness 0 emissiveColor 0.6 0.45 0 } geometry Box { size 42 0.15 0.01 } } ] }
+Pose { translation 5 -36.15 0.012 children [ Shape { appearance PBRAppearance { baseColor 0.9 0.9 0.9 roughness 1 metalness 0 emissiveColor 0.6 0.6 0.6 } geometry Box { size 42 0.15 0.01 } } ] }
+Pose { translation 5 -43.85 0.012 children [ Shape { appearance PBRAppearance { baseColor 0.9 0.9 0.9 roughness 1 metalness 0 emissiveColor 0.6 0.6 0.6 } geometry Box { size 42 0.15 0.01 } } ] }
+Pose { translation 50 -40 0.005 children [ Shape { appearance PBRAppearance { baseColor 0.12 0.12 0.13 roughness 1 metalness 0 } geometry Box { size 32 8 0.01 } } ] }
+Pose { translation 50 -40 0.012 children [ Shape { appearance PBRAppearance { baseColor 0.9 0.7 0 roughness 1 metalness 0 emissiveColor 0.6 0.45 0 } geometry Box { size 32 0.15 0.01 } } ] }
+Pose { translation 50 -36.15 0.012 children [ Shape { appearance PBRAppearance { baseColor 0.9 0.9 0.9 roughness 1 metalness 0 emissiveColor 0.6 0.6 0.6 } geometry Box { size 32 0.15 0.01 } } ] }
+Pose { translation 50 -43.85 0.012 children [ Shape { appearance PBRAppearance { baseColor 0.9 0.9 0.9 roughness 1 metalness 0 emissiveColor 0.6 0.6 0.6 } geometry Box { size 32 0.15 0.01 } } ] }
+Pose { translation 70 -20 0.005 children [ Shape { appearance PBRAppearance { baseColor 0.12 0.12 0.13 roughness 1 metalness 0 } geometry Box { size 8 32 0.01 } } ] }
+Pose { translation 70 -20 0.012 children [ Shape { appearance PBRAppearance { baseColor 0.9 0.7 0 roughness 1 metalness 0 emissiveColor 0.6 0.45 0 } geometry Box { size 0.15 32 0.01 } } ] }
+Pose { translation 73.85 -20 0.012 children [ Shape { appearance PBRAppearance { baseColor 0.9 0.9 0.9 roughness 1 metalness 0 emissiveColor 0.6 0.6 0.6 } geometry Box { size 0.15 32 0.01 } } ] }
+Pose { translation 66.15 -20 0.012 children [ Shape { appearance PBRAppearance { baseColor 0.9 0.9 0.9 roughness 1 metalness 0 emissiveColor 0.6 0.6 0.6 } geometry Box { size 0.15 32 0.01 } } ] }
+Pose { translation -24.8 2 0.013 children [ Shape { appearance PBRAppearance { baseColor 0.9 0.9 0.9 roughness 1 metalness 0 } geometry Box { size 0.3 3.4 0.01 } } ] }
+Pose { translation -15.2 -2 0.013 children [ Shape { appearance PBRAppearance { baseColor 0.9 0.9 0.9 roughness 1 metalness 0 } geometry Box { size 0.3 3.4 0.01 } } ] }
+Pose { translation -22 -4.8 0.013 children [ Shape { appearance PBRAppearance { baseColor 0.9 0.9 0.9 roughness 1 metalness 0 } geometry Box { size 3.4 0.3 0.01 } } ] }
+Pose { translation -18 4.8 0.013 children [ Shape { appearance PBRAppearance { baseColor 0.9 0.9 0.9 roughness 1 metalness 0 } geometry Box { size 3.4 0.3 0.01 } } ] }
+Pose { translation 25.2 2 0.013 children [ Shape { appearance PBRAppearance { baseColor 0.9 0.9 0.9 roughness 1 metalness 0 } geometry Box { size 0.3 3.4 0.01 } } ] }
+Pose { translation 34.8 -2 0.013 children [ Shape { appearance PBRAppearance { baseColor 0.9 0.9 0.9 roughness 1 metalness 0 } geometry Box { size 0.3 3.4 0.01 } } ] }
+Pose { translation 28 -4.8 0.013 children [ Shape { appearance PBRAppearance { baseColor 0.9 0.9 0.9 roughness 1 metalness 0 } geometry Box { size 3.4 0.3 0.01 } } ] }
+Pose { translation 32 4.8 0.013 children [ Shape { appearance PBRAppearance { baseColor 0.9 0.9 0.9 roughness 1 metalness 0 } geometry Box { size 3.4 0.3 0.01 } } ] }
+Pose { translation -45 -3 0.0115 children [ Shape { appearance PBRAppearance { baseColor 0.5 0.5 0.5 roughness 1 metalness 0 } geometry Box { size 2 0.6 0.01 } } ] }
+Pose { translation -45 -1 0.0115 children [ Shape { appearance PBRAppearance { baseColor 0.5 0.5 0.5 roughness 1 metalness 0 } geometry Box { size 2 0.6 0.01 } } ] }
+Pose { translation -45 1 0.0115 children [ Shape { appearance PBRAppearance { baseColor 0.5 0.5 0.5 roughness 1 metalness 0 } geometry Box { size 2 0.6 0.01 } } ] }
+Pose { translation -45 3 0.0115 children [ Shape { appearance PBRAppearance { baseColor 0.5 0.5 0.5 roughness 1 metalness 0 } geometry Box { size 2 0.6 0.01 } } ] }
+] }
+Solid { translation -14.5 5.5 0 rotation 0 0 1 0.0000 name "light0" children [
+Pose { translation 0 0 1 children [ Shape { appearance PBRAppearance { baseColor 0.3 0.3 0.3 roughness 1 metalness 0 } geometry Box { size 0.12 0.12 2 } } ] }
+Pose { translation 0 0 2.9 children [ Shape { appearance PBRAppearance { baseColor 0.03 0.03 0.03 roughness 1 metalness 0 } geometry Box { size 0.25 0.6 1.7 } } ] }
+Pose { translation -0.18 0 3.4 children [ Shape { appearance DEF LAMP0_red PBRAppearance { baseColor 0.05 0.05 0.05 roughness 1 metalness 0 emissiveColor 0 0 0 } geometry Sphere { radius 0.22 } } ] }
+Pose { translation -0.18 0 2.9 children [ Shape { appearance DEF LAMP0_yellow PBRAppearance { baseColor 0.05 0.05 0.05 roughness 1 metalness 0 emissiveColor 0 0 0 } geometry Sphere { radius 0.22 } } ] }
+Pose { translation -0.18 0 2.4 children [ Shape { appearance DEF LAMP0_green PBRAppearance { baseColor 0.05 0.05 0.05 roughness 1 metalness 0 emissiveColor 0 0 0 } geometry Sphere { radius 0.22 } } ] }
+] boundingObject Pose { translation 0 0 1 children [ Box { size 0.12 0.12 2 } ] } }
+Solid { translation -25.5 -5.5 0 rotation 0 0 1 3.1416 name "light1" children [
+Pose { translation 0 0 1 children [ Shape { appearance PBRAppearance { baseColor 0.3 0.3 0.3 roughness 1 metalness 0 } geometry Box { size 0.12 0.12 2 } } ] }
+Pose { translation 0 0 2.9 children [ Shape { appearance PBRAppearance { baseColor 0.03 0.03 0.03 roughness 1 metalness 0 } geometry Box { size 0.25 0.6 1.7 } } ] }
+Pose { translation -0.18 0 3.4 children [ Shape { appearance DEF LAMP1_red PBRAppearance { baseColor 0.05 0.05 0.05 roughness 1 metalness 0 emissiveColor 0 0 0 } geometry Sphere { radius 0.22 } } ] }
+Pose { translation -0.18 0 2.9 children [ Shape { appearance DEF LAMP1_yellow PBRAppearance { baseColor 0.05 0.05 0.05 roughness 1 metalness 0 emissiveColor 0 0 0 } geometry Sphere { radius 0.22 } } ] }
+Pose { translation -0.18 0 2.4 children [ Shape { appearance DEF LAMP1_green PBRAppearance { baseColor 0.05 0.05 0.05 roughness 1 metalness 0 emissiveColor 0 0 0 } geometry Sphere { radius 0.22 } } ] }
+] boundingObject Pose { translation 0 0 1 children [ Box { size 0.12 0.12 2 } ] } }
+Solid { translation -25.5 5.5 0 rotation 0 0 1 1.5708 name "light2" children [
+Pose { translation 0 0 1 children [ Shape { appearance PBRAppearance { baseColor 0.3 0.3 0.3 roughness 1 metalness 0 } geometry Box { size 0.12 0.12 2 } } ] }
+Pose { translation 0 0 2.9 children [ Shape { appearance PBRAppearance { baseColor 0.03 0.03 0.03 roughness 1 metalness 0 } geometry Box { size 0.25 0.6 1.7 } } ] }
+Pose { translation -0.18 0 3.4 children [ Shape { appearance DEF LAMP2_red PBRAppearance { baseColor 0.05 0.05 0.05 roughness 1 metalness 0 emissiveColor 0 0 0 } geometry Sphere { radius 0.22 } } ] }
+Pose { translation -0.18 0 2.9 children [ Shape { appearance DEF LAMP2_yellow PBRAppearance { baseColor 0.05 0.05 0.05 roughness 1 metalness 0 emissiveColor 0 0 0 } geometry Sphere { radius 0.22 } } ] }
+Pose { translation -0.18 0 2.4 children [ Shape { appearance DEF LAMP2_green PBRAppearance { baseColor 0.05 0.05 0.05 roughness 1 metalness 0 emissiveColor 0 0 0 } geometry Sphere { radius 0.22 } } ] }
+] boundingObject Pose { translation 0 0 1 children [ Box { size 0.12 0.12 2 } ] } }
+Solid { translation -14.5 -5.5 0 rotation 0 0 1 -1.5708 name "light3" children [
+Pose { translation 0 0 1 children [ Shape { appearance PBRAppearance { baseColor 0.3 0.3 0.3 roughness 1 metalness 0 } geometry Box { size 0.12 0.12 2 } } ] }
+Pose { translation 0 0 2.9 children [ Shape { appearance PBRAppearance { baseColor 0.03 0.03 0.03 roughness 1 metalness 0 } geometry Box { size 0.25 0.6 1.7 } } ] }
+Pose { translation -0.18 0 3.4 children [ Shape { appearance DEF LAMP3_red PBRAppearance { baseColor 0.05 0.05 0.05 roughness 1 metalness 0 emissiveColor 0 0 0 } geometry Sphere { radius 0.22 } } ] }
+Pose { translation -0.18 0 2.9 children [ Shape { appearance DEF LAMP3_yellow PBRAppearance { baseColor 0.05 0.05 0.05 roughness 1 metalness 0 emissiveColor 0 0 0 } geometry Sphere { radius 0.22 } } ] }
+Pose { translation -0.18 0 2.4 children [ Shape { appearance DEF LAMP3_green PBRAppearance { baseColor 0.05 0.05 0.05 roughness 1 metalness 0 emissiveColor 0 0 0 } geometry Sphere { radius 0.22 } } ] }
+] boundingObject Pose { translation 0 0 1 children [ Box { size 0.12 0.12 2 } ] } }
+Solid { translation 35.5 5.5 0 rotation 0 0 1 0.0000 name "light4" children [
+Pose { translation 0 0 1 children [ Shape { appearance PBRAppearance { baseColor 0.3 0.3 0.3 roughness 1 metalness 0 } geometry Box { size 0.12 0.12 2 } } ] }
+Pose { translation 0 0 2.9 children [ Shape { appearance PBRAppearance { baseColor 0.03 0.03 0.03 roughness 1 metalness 0 } geometry Box { size 0.25 0.6 1.7 } } ] }
+Pose { translation -0.18 0 3.4 children [ Shape { appearance DEF LAMP4_red PBRAppearance { baseColor 0.05 0.05 0.05 roughness 1 metalness 0 emissiveColor 0 0 0 } geometry Sphere { radius 0.22 } } ] }
+Pose { translation -0.18 0 2.9 children [ Shape { appearance DEF LAMP4_yellow PBRAppearance { baseColor 0.05 0.05 0.05 roughness 1 metalness 0 emissiveColor 0 0 0 } geometry Sphere { radius 0.22 } } ] }
+Pose { translation -0.18 0 2.4 children [ Shape { appearance DEF LAMP4_green PBRAppearance { baseColor 0.05 0.05 0.05 roughness 1 metalness 0 emissiveColor 0 0 0 } geometry Sphere { radius 0.22 } } ] }
+] boundingObject Pose { translation 0 0 1 children [ Box { size 0.12 0.12 2 } ] } }
+Solid { translation 24.5 -5.5 0 rotation 0 0 1 3.1416 name "light5" children [
+Pose { translation 0 0 1 children [ Shape { appearance PBRAppearance { baseColor 0.3 0.3 0.3 roughness 1 metalness 0 } geometry Box { size 0.12 0.12 2 } } ] }
+Pose { translation 0 0 2.9 children [ Shape { appearance PBRAppearance { baseColor 0.03 0.03 0.03 roughness 1 metalness 0 } geometry Box { size 0.25 0.6 1.7 } } ] }
+Pose { translation -0.18 0 3.4 children [ Shape { appearance DEF LAMP5_red PBRAppearance { baseColor 0.05 0.05 0.05 roughness 1 metalness 0 emissiveColor 0 0 0 } geometry Sphere { radius 0.22 } } ] }
+Pose { translation -0.18 0 2.9 children [ Shape { appearance DEF LAMP5_yellow PBRAppearance { baseColor 0.05 0.05 0.05 roughness 1 metalness 0 emissiveColor 0 0 0 } geometry Sphere { radius 0.22 } } ] }
+Pose { translation -0.18 0 2.4 children [ Shape { appearance DEF LAMP5_green PBRAppearance { baseColor 0.05 0.05 0.05 roughness 1 metalness 0 emissiveColor 0 0 0 } geometry Sphere { radius 0.22 } } ] }
+] boundingObject Pose { translation 0 0 1 children [ Box { size 0.12 0.12 2 } ] } }
+Solid { translation 24.5 5.5 0 rotation 0 0 1 1.5708 name "light6" children [
+Pose { translation 0 0 1 children [ Shape { appearance PBRAppearance { baseColor 0.3 0.3 0.3 roughness 1 metalness 0 } geometry Box { size 0.12 0.12 2 } } ] }
+Pose { translation 0 0 2.9 children [ Shape { appearance PBRAppearance { baseColor 0.03 0.03 0.03 roughness 1 metalness 0 } geometry Box { size 0.25 0.6 1.7 } } ] }
+Pose { translation -0.18 0 3.4 children [ Shape { appearance DEF LAMP6_red PBRAppearance { baseColor 0.05 0.05 0.05 roughness 1 metalness 0 emissiveColor 0 0 0 } geometry Sphere { radius 0.22 } } ] }
+Pose { translation -0.18 0 2.9 children [ Shape { appearance DEF LAMP6_yellow PBRAppearance { baseColor 0.05 0.05 0.05 roughness 1 metalness 0 emissiveColor 0 0 0 } geometry Sphere { radius 0.22 } } ] }
+Pose { translation -0.18 0 2.4 children [ Shape { appearance DEF LAMP6_green PBRAppearance { baseColor 0.05 0.05 0.05 roughness 1 metalness 0 emissiveColor 0 0 0 } geometry Sphere { radius 0.22 } } ] }
+] boundingObject Pose { translation 0 0 1 children [ Box { size 0.12 0.12 2 } ] } }
+Solid { translation 35.5 -5.5 0 rotation 0 0 1 -1.5708 name "light7" children [
+Pose { translation 0 0 1 children [ Shape { appearance PBRAppearance { baseColor 0.3 0.3 0.3 roughness 1 metalness 0 } geometry Box { size 0.12 0.12 2 } } ] }
+Pose { translation 0 0 2.9 children [ Shape { appearance PBRAppearance { baseColor 0.03 0.03 0.03 roughness 1 metalness 0 } geometry Box { size 0.25 0.6 1.7 } } ] }
+Pose { translation -0.18 0 3.4 children [ Shape { appearance DEF LAMP7_red PBRAppearance { baseColor 0.05 0.05 0.05 roughness 1 metalness 0 emissiveColor 0 0 0 } geometry Sphere { radius 0.22 } } ] }
+Pose { translation -0.18 0 2.9 children [ Shape { appearance DEF LAMP7_yellow PBRAppearance { baseColor 0.05 0.05 0.05 roughness 1 metalness 0 emissiveColor 0 0 0 } geometry Sphere { radius 0.22 } } ] }
+Pose { translation -0.18 0 2.4 children [ Shape { appearance DEF LAMP7_green PBRAppearance { baseColor 0.05 0.05 0.05 roughness 1 metalness 0 emissiveColor 0 0 0 } geometry Sphere { radius 0.22 } } ] }
+] boundingObject Pose { translation 0 0 1 children [ Box { size 0.12 0.12 2 } ] } }
+Solid { translation -56 20 4.5 name "building0" children [ DEF B_building0 Shape { appearance PBRAppearance { baseColor 0.55 0.45 0.4 roughness 1 metalness 0 } geometry Box { size 10 10 9 } } ] boundingObject Box { size 10 10 9 } }
+Solid { translation -36 20 6.5 name "building1" children [ DEF B_building1 Shape { appearance PBRAppearance { baseColor 0.45 0.5 0.55 roughness 1 metalness 0 } geometry Box { size 10 10 13 } } ] boundingObject Box { size 10 10 13 } }
+Solid { translation -6 24 4 name "building2" children [ DEF B_building2 Shape { appearance PBRAppearance { baseColor 0.6 0.55 0.42 roughness 1 metalness 0 } geometry Box { size 10 10 8 } } ] boundingObject Box { size 10 10 8 } }
+Solid { translation 16 24 7 name "building3" children [ DEF B_building3 Shape { appearance PBRAppearance { baseColor 0.4 0.42 0.45 roughness 1 metalness 0 } geometry Box { size 10 10 14 } } ] boundingObject Box { size 10 10 14 } }
+Solid { translation -6 -20 6 name "building4" children [ DEF B_building4 Shape { appearance PBRAppearance { baseColor 0.55 0.45 0.4 roughness 1 metalness 0 } geometry Box { size 10 10 12 } } ] boundingObject Box { size 10 10 12 } }
+Solid { translation 16 -20 4.5 name "building5" children [ DEF B_building5 Shape { appearance PBRAppearance { baseColor 0.45 0.5 0.55 roughness 1 metalness 0 } geometry Box { size 10 10 9 } } ] boundingObject Box { size 10 10 9 } }
+Solid { translation 42 -20 5.5 name "building6" children [ DEF B_building6 Shape { appearance PBRAppearance { baseColor 0.6 0.55 0.42 roughness 1 metalness 0 } geometry Box { size 10 10 11 } } ] boundingObject Box { size 10 10 11 } }
+Solid { translation 58 -20 3.5 name "building7" children [ DEF B_building7 Shape { appearance PBRAppearance { baseColor 0.4 0.42 0.45 roughness 1 metalness 0 } geometry Box { size 10 10 7 } } ] boundingObject Box { size 10 10 7 } }
+Solid { translation 46 20 5 name "building8" children [ DEF B_building8 Shape { appearance PBRAppearance { baseColor 0.55 0.45 0.4 roughness 1 metalness 0 } geometry Box { size 10 10 10 } } ] boundingObject Box { size 10 10 10 } }
+Solid { translation 62 20 4 name "building9" children [ DEF B_building9 Shape { appearance PBRAppearance { baseColor 0.45 0.5 0.55 roughness 1 metalness 0 } geometry Box { size 10 10 8 } } ] boundingObject Box { size 10 10 8 } }
+Solid { translation -50 -18 5 name "building10" children [ DEF B_building10 Shape { appearance PBRAppearance { baseColor 0.6 0.55 0.42 roughness 1 metalness 0 } geometry Box { size 10 10 10 } } ] boundingObject Box { size 10 10 10 } }
+Solid { translation -34 -22 3.5 name "building11" children [ DEF B_building11 Shape { appearance PBRAppearance { baseColor 0.4 0.42 0.45 roughness 1 metalness 0 } geometry Box { size 10 10 7 } } ] boundingObject Box { size 10 10 7 } }
+Solid { translation -5 -56 6 name "building12" children [ DEF B_building12 Shape { appearance PBRAppearance { baseColor 0.55 0.45 0.4 roughness 1 metalness 0 } geometry Box { size 10 10 12 } } ] boundingObject Box { size 10 10 12 } }
+Solid { translation 48 -56 4.5 name "building13" children [ DEF B_building13 Shape { appearance PBRAppearance { baseColor 0.45 0.5 0.55 roughness 1 metalness 0 } geometry Box { size 10 10 9 } } ] boundingObject Box { size 10 10 9 } }
+Solid { translation -45 56 5.5 name "building14" children [ DEF B_building14 Shape { appearance PBRAppearance { baseColor 0.6 0.55 0.42 roughness 1 metalness 0 } geometry Box { size 10 10 11 } } ] boundingObject Box { size 10 10 11 } }
+Solid { translation 0 58 4 name "building15" children [ DEF B_building15 Shape { appearance PBRAppearance { baseColor 0.4 0.42 0.45 roughness 1 metalness 0 } geometry Box { size 10 10 8 } } ] boundingObject Box { size 10 10 8 } }
+Solid { translation 52 5.5 1 name "van" children [ DEF B_van Shape { appearance PBRAppearance { baseColor 0.85 0.85 0.8 roughness 1 metalness 0 } geometry Box { size 4.5 1.8 2 } } ] boundingObject Box { size 4.5 1.8 2 } }
+DEF NPC Solid { translation 64 -2 0 rotation 0 0 1 3.1416 name "NPC" children [
+Pose { translation 0 0 0.6 children [ Shape { appearance PBRAppearance { baseColor 0.7 0.1 0.1 roughness 1 metalness 0 } geometry Box { size 3.6 1.5 0.7 } } ] }
+Pose { translation -0.2 0 1.15 children [ Shape { appearance PBRAppearance { baseColor 0.2 0.2 0.25 roughness 1 metalness 0 } geometry Box { size 1.9 1.3 0.5 } } ] }
+] boundingObject Pose { translation 0 0 0.6 children [ Box { size 3.6 1.5 0.7 } ] } }
+DEF PED1 Pedestrian { translation -45 -6.5 1.27 rotation 0 0 1 1.5708 name "PED1" controllerArgs [ ] enableBoundingObject TRUE }
+DEF COW Solid { translation 5 7 0 rotation 0 0 1 -1.5708 name "COW" children [
+Pose { translation 0 0 0.85 children [ Shape { appearance PBRAppearance { baseColor 0.75 0.68 0.58 roughness 1 metalness 0 } geometry Box { size 1.6 0.65 0.8 } } ] }
+Pose { translation 1 0 1.25 children [ Shape { appearance PBRAppearance { baseColor 0.75 0.68 0.58 roughness 1 metalness 0 } geometry Box { size 0.5 0.3 0.35 } } ] }
+Pose { translation 0.95 0 1.5 children [ Shape { appearance PBRAppearance { baseColor 0.25 0.18 0.14 roughness 1 metalness 0 } geometry Box { size 0.08 0.6 0.08 } } ] }
+Pose { translation -0.6 -0.2 0.3 children [ Shape { appearance PBRAppearance { baseColor 0.25 0.18 0.14 roughness 1 metalness 0 } geometry Box { size 0.14 0.14 0.6 } } ] }
+Pose { translation -0.6 0.2 0.3 children [ Shape { appearance PBRAppearance { baseColor 0.25 0.18 0.14 roughness 1 metalness 0 } geometry Box { size 0.14 0.14 0.6 } } ] }
+Pose { translation 0.6 -0.2 0.3 children [ Shape { appearance PBRAppearance { baseColor 0.25 0.18 0.14 roughness 1 metalness 0 } geometry Box { size 0.14 0.14 0.6 } } ] }
+Pose { translation 0.6 0.2 0.3 children [ Shape { appearance PBRAppearance { baseColor 0.25 0.18 0.14 roughness 1 metalness 0 } geometry Box { size 0.14 0.14 0.6 } } ] }
+] boundingObject Pose { translation 0 0 0.65 children [ Box { size 1.6 0.65 1.3 } ] } }
+DEF JAYWALKER Pedestrian { translation 55.2 6.5 1.27 rotation 0 0 1 -1.5708 name "JAYWALKER" controllerArgs [ ] enableBoundingObject TRUE }
+DEF BREAKDOWN Solid { translation 22 -47 0 rotation 0 0 1 2.4469 name "BREAKDOWN" children [
+Pose { translation 0 0 0.6 children [ Shape { appearance PBRAppearance { baseColor 0.9 0.6 0.1 roughness 1 metalness 0 } geometry Box { size 3.6 1.5 0.7 } } ] }
+Pose { translation -0.2 0 1.15 children [ Shape { appearance PBRAppearance { baseColor 0.2 0.2 0.25 roughness 1 metalness 0 } geometry Box { size 1.9 1.3 0.5 } } ] }
+] boundingObject Pose { translation 0 0 0.6 children [ Box { size 3.6 1.5 0.7 } ] } }
+DEF JUMPER Solid { translation -11.2 -2 0 rotation 0 0 1 3.1416 name "JUMPER" children [
+Pose { translation 0 0 0.6 children [ Shape { appearance PBRAppearance { baseColor 0.15 0.5 0.3 roughness 1 metalness 0 } geometry Box { size 3.6 1.5 0.7 } } ] }
+Pose { translation -0.2 0 1.15 children [ Shape { appearance PBRAppearance { baseColor 0.2 0.2 0.25 roughness 1 metalness 0 } geometry Box { size 1.9 1.3 0.5 } } ] }
+] boundingObject Pose { translation 0 0 0.6 children [ Box { size 3.6 1.5 0.7 } ] } }
+DEF WRONG_SIDE Solid { translation -60 38 0 rotation 0 0 1 0.0000 name "WRONG_SIDE" children [
+Pose { translation 0 0 0.6 children [ Shape { appearance PBRAppearance { baseColor 0.5 0.2 0.55 roughness 1 metalness 0 } geometry Box { size 3.6 1.5 0.7 } } ] }
+Pose { translation -0.2 0 1.15 children [ Shape { appearance PBRAppearance { baseColor 0.2 0.2 0.25 roughness 1 metalness 0 } geometry Box { size 1.9 1.3 0.5 } } ] }
+] boundingObject Pose { translation 0 0 0.6 children [ Box { size 3.6 1.5 0.7 } ] } }
+DEF CAR Robot { translation -60 2 0.32 name "car" controller "<extern>" supervisor FALSE children [
+Pose { translation 0.8 0 0.2 children [ Shape { appearance PBRAppearance { baseColor 0.1 0.25 0.8 roughness 1 metalness 0 } geometry Box { size 2.4 0.8 0.4 } } ] }
+Pose { translation 0.5 0 0.5 children [ Shape { appearance PBRAppearance { baseColor 0.7 0.8 0.9 roughness 1 metalness 0 } geometry Box { size 1.2 0.75 0.3 } } ] }
+HingeJoint { jointParameters HingeJointParameters { axis 0 1 0 anchor 0 0.55 0 } device [ RotationalMotor { name "drive_left" maxVelocity 40 maxTorque 400 } ] endPoint Solid { translation 0 0.55 0 name "wheel_rear_left" children [ Pose { rotation 1 0 0 1.5708 children [ Shape { appearance PBRAppearance { baseColor 0.03 0.03 0.03 roughness 1 metalness 0 } geometry Cylinder { radius 0.3 height 0.2 } } ] } ] boundingObject Pose { rotation 1 0 0 1.5708 children [ Cylinder { radius 0.3 height 0.2 } ] } physics Physics { density -1 mass 12 } } }
+HingeJoint { jointParameters HingeJointParameters { axis 0 1 0 anchor 0 -0.55 0 } device [ RotationalMotor { name "drive_right" maxVelocity 40 maxTorque 400 } ] endPoint Solid { translation 0 -0.55 0 name "wheel_rear_right" children [ Pose { rotation 1 0 0 1.5708 children [ Shape { appearance PBRAppearance { baseColor 0.03 0.03 0.03 roughness 1 metalness 0 } geometry Cylinder { radius 0.3 height 0.2 } } ] } ] boundingObject Pose { rotation 1 0 0 1.5708 children [ Cylinder { radius 0.3 height 0.2 } ] } physics Physics { density -1 mass 12 } } }
+Hinge2Joint { jointParameters HingeJointParameters { axis 0 0 1 anchor 1.6 0.55 0 } jointParameters2 JointParameters { axis 0 1 0 } device [ RotationalMotor { name "steer_left" maxVelocity 2 maxTorque 500 minPosition -0.9 maxPosition 0.9 } ] endPoint Solid { translation 1.6 0.55 0 name "wheel_front_left" children [ Pose { rotation 1 0 0 1.5708 children [ Shape { appearance PBRAppearance { baseColor 0.03 0.03 0.03 roughness 1 metalness 0 } geometry Cylinder { radius 0.3 height 0.2 } } ] } ] boundingObject Pose { rotation 1 0 0 1.5708 children [ Cylinder { radius 0.3 height 0.2 } ] } physics Physics { density -1 mass 12 } } }
+Hinge2Joint { jointParameters HingeJointParameters { axis 0 0 1 anchor 1.6 -0.55 0 } jointParameters2 JointParameters { axis 0 1 0 } device [ RotationalMotor { name "steer_right" maxVelocity 2 maxTorque 500 minPosition -0.9 maxPosition 0.9 } ] endPoint Solid { translation 1.6 -0.55 0 name "wheel_front_right" children [ Pose { rotation 1 0 0 1.5708 children [ Shape { appearance PBRAppearance { baseColor 0.03 0.03 0.03 roughness 1 metalness 0 } geometry Cylinder { radius 0.3 height 0.2 } } ] } ] boundingObject Pose { rotation 1 0 0 1.5708 children [ Cylinder { radius 0.3 height 0.2 } ] } physics Physics { density -1 mass 12 } } }
+Camera { translation 0.5 0 1.1 rotation 0 1 0 0.1 name "camera" fieldOfView 1.2 width 320 height 240 near 0.3 }
+Lidar { translation 2.05 0 0.25 name "lidar" fieldOfView 3.14 horizontalResolution 361 numberOfLayers 1 near 0.1 minRange 0.2 maxRange 32 }
+GPS { name "gps" }
+InertialUnit { name "imu" }
+TouchSensor { translation 0.8 0 0.25 name "bumper" type "bumper" boundingObject Box { size 2.46 0.86 0.3 } physics Physics { density -1 mass 0.1 } }
+] boundingObject Pose { translation 0.8 0 0.2 children [ Box { size 2.4 0.8 0.4 } ] } physics Physics { density -1 mass 300 centerOfMass [ 0.8 0 0 ] } }
+Robot { name "traffic" controller "<extern>" supervisor TRUE }

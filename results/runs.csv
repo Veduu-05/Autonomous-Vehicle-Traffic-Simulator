@@ -1,0 +1,18 @@
+label,route_completion_%,collisions,mean_lane_error_m,within_0.5m_%,camera_lane_error_m,time_s,distance_m,mean_speed_mps
+classic city.wbt,70.7,0,0.037,100.0,0.088,55.8,159.9,2.87
+classic city.wbt,100,0,0.035,100.0,0.066,72.8,225.9,3.1
+rl city.wbt,100,0,0.092,100.0,0.059,72.1,225.3,3.13
+classic city_night.wbt,100,0,0.03,100.0,0.019,72.8,225.9,3.1
+rl city_fog.wbt,100,0,0.092,100.0,0.06,71.4,225.3,3.16
+rl city_night.wbt,100,0,0.094,100.0,0.02,72.1,225.2,3.12
+classic city.wbt,100,0,0.037,100.0,0.062,72.7,225.9,3.11
+classic city_fog.wbt,100,0,0.036,100.0,0.058,72.8,225.9,3.1
+classic city.wbt,100,0,0.034,100.0,0.06,73.3,226.0,3.08
+classic city.wbt,37.3,0,0.028,100.0,0.053,22.3,82.6,3.7
+classic city.wbt,100,0,0.034,100.0,0.065,73.0,226.0,3.09
+classic city_fog.wbt,100,0,0.036,100.0,0.063,72.8,225.9,3.1
+classic city_night.wbt,100,0,0.028,100.0,0.018,72.8,225.9,3.11
+classic city.wbt,100,0,0.042,100.0,0.054,37.6,143.7,3.82
+classic city.wbt,67.8,0,0.04,100.0,0.084,25.2,96.8,3.84
+rl city.wbt,38.6,0,0.09,100.0,0.064,14.2,54.6,3.83
+classic town.wbt,81.6,0,0.028,100.0,0.074,101.5,332.7,3.28

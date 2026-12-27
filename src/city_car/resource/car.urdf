@@ -1,0 +1,24 @@
+<?xml version="1.0" ?>
+<robot name="car">
+  <webots>
+    <device reference="camera" type="Camera">
+      <ros>
+        <enabled>true</enabled>
+        <topicName>/camera</topicName>
+        <updateRate>10</updateRate>
+        <alwaysOn>true</alwaysOn>
+        <frameName>camera</frameName>
+      </ros>
+    </device>
+    <device reference="lidar" type="Lidar">
+      <ros>
+        <enabled>true</enabled>
+        <topicName>/scan</topicName>
+        <updateRate>10</updateRate>
+        <alwaysOn>true</alwaysOn>
+        <frameName>lidar</frameName>
+      </ros>
+    </device>
+    <plugin type="city_car.car_plugin.CarPlugin" />
+  </webots>
+</robot>
